@@ -111,7 +111,7 @@ int main()
                         Tick();
                 }
 
-                ////// draw  ///////
+                ////// draw ///////
                 window.clear();
 
                 for (int i = 0; i < N; i++)
